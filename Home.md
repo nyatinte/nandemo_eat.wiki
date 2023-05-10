@@ -1,1 +1,3 @@
-![なんでもEAT](https://github.com/nyatinte/nandemo_eat/assets/104000239/e736dead-40b1-47e6-a908-6948c2f6b640)
+
+![icon-512x512](https://github.com/nyatinte/nandemo_eat/assets/104000239/c685e417-9f2a-4953-a643-740f163ce3eb)
+
